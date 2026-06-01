@@ -1,0 +1,132 @@
+/* ===== YKI - Siyah Sarı Tema ===== */
+
+QMainWindow, QWidget {
+    background-color: #0d0d0d;
+    color: #f5c400;
+    font-family: "Consolas", "Courier New", monospace;
+}
+
+/* Üst telemetri kartları */
+#card {
+    background-color: #141414;
+    border: 1px solid #3a3000;
+    border-radius: 4px;
+}
+#card:hover { border: 1px solid #f5c400; }
+
+#cardTitle {
+    color: #7a6500;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+#cardValue {
+    color: #f5c400;
+    font-size: 26px;
+    font-weight: bold;
+}
+#cardUnit {
+    color: #a08800;
+    font-size: 11px;
+}
+
+/* Mod kartı özel renkleri (dinamik olarak set edilir) */
+#modValue { font-size: 22px; font-weight: bold; }
+
+/* Pil */
+#batteryBar {
+    background-color: #141414;
+    border: 1px solid #3a3000;
+    border-radius: 2px;
+    height: 18px;
+    text-align: center;
+    color: #0d0d0d;
+    font-weight: bold;
+    font-size: 11px;
+}
+#batteryBar::chunk { background-color: #f5c400; border-radius: 2px; }
+#batteryBarLow::chunk { background-color: #ff6600; }
+#batteryBarCritical::chunk { background-color: #cc0000; }
+
+/* Harita */
+#mapWidget {
+    background-color: #0a0a0a;
+    border: 1px solid #3a3000;
+    border-radius: 4px;
+}
+
+/* Olay listesi */
+#eventList {
+    background-color: #0a0a0a;
+    border: 1px solid #3a3000;
+    border-radius: 4px;
+    font-size: 12px;
+}
+#eventList::item { padding: 3px 8px; border-bottom: 1px solid #1a1a1a; }
+#eventList::item:selected { background-color: #1a1400; }
+
+/* Komut girişi */
+#commandInput {
+    background-color: #141414;
+    border: 1px solid #3a3000;
+    border-radius: 3px;
+    color: #f5c400;
+    font-size: 14px;
+    padding: 6px 10px;
+    font-family: "Consolas", "Courier New", monospace;
+}
+#commandInput:focus { border: 1px solid #f5c400; }
+
+/* Butonlar */
+#btnSend {
+    background-color: #f5c400;
+    color: #0d0d0d;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 7px 20px;
+}
+#btnSend:hover { background-color: #ffd700; }
+#btnSend:pressed { background-color: #c9a000; }
+
+#btnHelp {
+    background-color: #1a1a1a;
+    color: #f5c400;
+    border: 1px solid #3a3000;
+    border-radius: 3px;
+    font-size: 12px;
+    padding: 7px 14px;
+}
+#btnHelp:hover { border: 1px solid #f5c400; }
+
+/* Bölüm başlıkları */
+#sectionTitle {
+    color: #7a6500;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding: 2px 0px;
+}
+
+/* Grafik arka planı */
+#chartContainer {
+    background-color: #0a0a0a;
+    border: 1px solid #3a3000;
+    border-radius: 4px;
+}
+
+/* Ayraç çizgileri */
+#divider { background-color: #2a2000; max-height: 1px; }
+
+/* Başlık çubuğu */
+#titleBar {
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #2a2000;
+    padding: 4px 0px;
+}
+#titleText {
+    color: #f5c400;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+#subtitleText { color: #5a4a00; font-size: 10px; }
